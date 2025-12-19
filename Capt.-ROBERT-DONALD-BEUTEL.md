@@ -5,8 +5,8 @@
 <p> Home of Record* IL
 
 ***
-<h2> Public Website Documentation
-[DPAA Link](https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM) 
+<h2> Public Website Documentation</h2>
+> <a href = "https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM"> DPAA Link </a>
 
 ### Bibliography
 Public Website Documentation
