@@ -6,7 +6,7 @@
 <p> Case 1781
 
 <h2> Summary of Known Facts </h2>
-<p> DATE, Flying Low (ALT), Cloud Cover, WIND,  Time of Ejection, Wreckage Coordinates (Known):, Flightpath, approximate flight map</p>
+<p> DATE, Flying Low (ALT), Cloud Cover, WIND,  Time of Ejection, Wreckage Coordinates (Known):, Flightpath, 16°20′00″N, 104°58′00″E (WC015965) approximate flight map</p>
 <h2> Summary of Inferred Facts </h2>
 
 <h2> Additional Researcher Considerations </h2>
