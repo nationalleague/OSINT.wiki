@@ -3,4 +3,4 @@ Welcome to the National League of POW/Families OSINT wiki! This is a repository 
 
 
 Current Priority Cases - Laos
-> [beutel](https://github.com/nationalleague/OSINT/wiki/Capt.-ROBERT-DONALD-BEUTEL)
+> [Capt. Robert Beutel](https://github.com/nationalleague/OSINT/wiki/Capt.-ROBERT-DONALD-BEUTEL)
