@@ -5,6 +5,10 @@
 <p> Home of Record* IL
 
 ***
+<h2> Public Website Documentation
+[DPAA Link](https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM) 
 
-[DPAA Link](https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM)
-
+### Bibliography
+Public Website Documentation
+* Defense POW/MIA Accounting Agency. “Capt. Robert Donald Beutel – Service Member Profile.” Defense POW/MIA Accounting Agency. Accessed December 19, 2025. [https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM](https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM&utm_source=chatgpt.com)
+.
