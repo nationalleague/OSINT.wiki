@@ -5,8 +5,16 @@
 <p> Home of Record* IL
 
 ***
+<h2> Summary of Known Facts </h2>
+<p> DATE, Flying Low (ALT), Cloud Cover, WIND,  Time of Ejection, Wreckage Coordinates (Known):, Flightpath, approximate flight map</p>
+<h2> Summary of Inferred Facts </h2>
+
+
+
 <h2> Public Website Documentation</h2>
 > <a href = "https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM"> DPAA Link </a>
+<h2> Service Records </h2>
+<h2> Eyewitness Accounts </h2>
 
 ### Bibliography
 Public Website Documentation
