@@ -3,6 +3,7 @@
 <p> Historical Country of Loss: Laos
 <p> Current Country of Loss: Laos
 <p> Home of Record* IL
+<p> Case 1781
 
 <h2> Summary of Known Facts </h2>
 <p> DATE, Flying Low (ALT), Cloud Cover, WIND,  Time of Ejection, Wreckage Coordinates (Known):, Flightpath, approximate flight map</p>
@@ -20,5 +21,7 @@
 
 ### Bibliography
 Public Website Documentation
-* Defense POW/MIA Accounting Agency. “Capt. Robert Donald Beutel – Service Member Profile.” Defense POW/MIA Accounting Agency. Accessed December 19, 2025. [https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM](https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM&utm_source=chatgpt.com)
-.
+* Defense POW/MIA Accounting Agency. “Capt. Robert Donald Beutel – Service Member Profile.” Defense POW/MIA Accounting Agency. [https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM](https://dpaa-mil.sites.crmforce.mil/dpaaProfile?id=a0Jt00000001UPzEAM)
+<br>
+Facts
+* Mortati, Joseph. "Owl-08", 2009. <a href="https://www.f-4phantom.com/wp-content/uploads/2012/02/owl-08.pdf">Owl-08 URL</a>
