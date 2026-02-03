@@ -6,7 +6,7 @@ Last Known Alive (LKA) Cases are...
 
 
 ## OSINT Priority Cases
-Eugene DeBruin
+Eugene DeBruin<br>
 Sgt. Louis Buckley
 
 ## ALL LKA Cases
