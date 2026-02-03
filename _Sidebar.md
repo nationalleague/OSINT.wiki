@@ -8,6 +8,5 @@
     <ul>
       <li><a href="https://github.com/nationalleague/OSINT/wiki/LKA-Cases">LKA Cases</li>
     </ul>
-https://github.com/nationalleague/OSINT/wiki/LKA-Cases
 </li>
 </ul>
