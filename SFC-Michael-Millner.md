@@ -1,3 +1,5 @@
+<h1>SFC Michael Millner 
+<img width="225" height="300" alt="images" src="https://github.com/user-attachments/assets/34f82feb-99a0-47d6-9cea-0421dcb90444" /></h1> 
 <p> Unit: DET A 5 SPFC GP
 <p> Historical Country of Loss: Vietnam
 <p> Current Country of Loss: Vietnam
